@@ -177,3 +177,10 @@ Raw datasets and model checkpoints are not distributed
 with this repository.
 
 [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## Academic Context
+
+This project was developed as part of the Neural Networks
+for Imaging course within the Second-Level Master's
+programme in Data Analytics – AI and Social Data
+at Roma Tre University (academic year 2026–2027).
