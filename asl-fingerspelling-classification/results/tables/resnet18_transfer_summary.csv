@@ -1,0 +1,2 @@
+model,initialization,total_parameters,trainable_parameters,epochs,selected_epoch,training_time_s,val_loss,val_accuracy,val_macro_f1,test_loss,test_accuracy,test_macro_f1,mean_confidence,confidence_gap,ece,brier_score
+ResNet18,ImageNet-1K,11188824,8406040,11,11,6768.891932300001,0.0002585041078667342,1.0,1.0,0.0003521305418877214,1.0,1.0,0.9996611,-0.0003389120101928711,0.00033894517836594674,4.676199866373585e-05

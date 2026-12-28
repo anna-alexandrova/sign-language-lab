@@ -1,0 +1,2 @@
+model,initialization,total_parameters,trainable_parameters,epochs,selected_epoch,training_time_s,val_loss,val_accuracy,val_macro_f1,test_loss,test_accuracy,test_macro_f1,mean_confidence,confidence_gap,ece,brier_score
+SmallVGG,Random,587768,587768,6,5,199.943977500021,0.21708135733706901,0.9712256419595702,0.971533243482675,0.25933384606591336,0.9592861126603458,0.9575069762453318,0.9808044,0.02151829,0.021925464771143627,0.06532915593604227

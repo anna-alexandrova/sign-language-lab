@@ -1,0 +1,3 @@
+group,samples,letters,scratch_mean_confidence,transfer_mean_confidence,scratch_min_confidence,transfer_min_confidence
+Scratch below 90%,14,T,0.8516626207142856,0.99520546,0.7031489,0.94052684
+Transfer below 90%,7,E,0.9997921442857143,0.87846196,0.99969447,0.842199

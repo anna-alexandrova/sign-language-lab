@@ -1,0 +1,2 @@
+model,initialization,total_parameters,trainable_parameters,epochs,selected_epoch,training_time_s,val_loss,val_accuracy,val_macro_f1,test_loss,test_accuracy,test_macro_f1,mean_confidence,confidence_gap,ece,brier_score
+ResNet18,Random,11188824,11188824,17,12,21625.850909799978,0.0010350540963538588,1.0,1.0,0.0004951839311125912,1.0,1.0,0.99953675,-0.00046324729919433594,0.0004633251791617356,0.00010583618821265393

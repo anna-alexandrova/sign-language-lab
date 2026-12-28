@@ -1,0 +1,3 @@
+experiment,correct_under_both,incorrect_under_both,corrected_errors,introduced_errors,net_change_correct,changed_predictions,changed_predictions_pct
+ResNet18 Scratch,63,633,14,10,4,210,29.166666666666668
+ResNet18 Transfer,52,559,45,64,-19,511,70.97222222222223
